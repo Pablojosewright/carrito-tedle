@@ -105,152 +105,17 @@ button{border:0;border-radius:10px;padding:11px 15px;font-weight:900;cursor:poin
           <div class="form-grid">
             <div class="full">
               <label>Producto de lista TEDLE</label>
-              <select id="producto" onchange="updateProductInfo()">
-                <option value="">Seleccionar producto</option>
-<optgroup label="Paneles">
-<option data-cat="Paneles" value="Paneles|||AS-7M120N-BHC-480W|||Amerisolar panel solar bifacial monocristalino tipo N 480Wp">AS-7M120N-BHC-480W — Amerisolar panel solar bifacial monocristalino tipo N 480Wp</option>
-<option data-cat="Paneles" value="Paneles|||AS-7M120N-BHC-485W|||Amerisolar panel solar bifacial monocristalino tipo N 485Wp">AS-7M120N-BHC-485W — Amerisolar panel solar bifacial monocristalino tipo N 485Wp</option>
-<option data-cat="Paneles" value="Paneles|||RSM144-9-585-BNDG|||Risen panel solar bifacial monocristalino tipo N 585Wp">RSM144-9-585-BNDG — Risen panel solar bifacial monocristalino tipo N 585Wp</option>
-<option data-cat="Paneles" value="Paneles|||RSM132-8-720-BHDG|||Risen panel solar bifacial tipo N HJT 720Wp">RSM132-8-720-BHDG — Risen panel solar bifacial tipo N HJT 720Wp</option>
-</optgroup>
-<optgroup label="Inversores">
-<option data-cat="Inversores" value="Inversores|||GW3300-XS-30|||GoodWe on-grid monofásico 3.3kW">GW3300-XS-30 — GoodWe on-grid monofásico 3.3kW</option>
-<option data-cat="Inversores" value="Inversores|||GW6000-DNS-30|||GoodWe on-grid monofásico 6kW">GW6000-DNS-30 — GoodWe on-grid monofásico 6kW</option>
-<option data-cat="Inversores" value="Inversores|||GW3000-ES-20|||GoodWe híbrido monofásico 3kW">GW3000-ES-20 — GoodWe híbrido monofásico 3kW</option>
-<option data-cat="Inversores" value="Inversores|||GW6000M-ES-20|||GoodWe híbrido monofásico 6kW">GW6000M-ES-20 — GoodWe híbrido monofásico 6kW</option>
-<option data-cat="Inversores" value="Inversores|||GW8000-ES-C10|||GoodWe híbrido monofásico 8kW">GW8000-ES-C10 — GoodWe híbrido monofásico 8kW</option>
-<option data-cat="Inversores" value="Inversores|||GW10K-SDT-30|||GoodWe on-grid trifásico 10kW">GW10K-SDT-30 — GoodWe on-grid trifásico 10kW</option>
-<option data-cat="Inversores" value="Inversores|||GW15K-SDT-30|||GoodWe on-grid trifásico 15kW">GW15K-SDT-30 — GoodWe on-grid trifásico 15kW</option>
-<option data-cat="Inversores" value="Inversores|||GW20K-SDT-30|||GoodWe on-grid trifásico 20kW">GW20K-SDT-30 — GoodWe on-grid trifásico 20kW</option>
-<option data-cat="Inversores" value="Inversores|||GW25KT-DT|||GoodWe on-grid trifásico 25kW">GW25KT-DT — GoodWe on-grid trifásico 25kW</option>
-<option data-cat="Inversores" value="Inversores|||GW25K-SDT-C30|||GoodWe on-grid trifásico 25kW">GW25K-SDT-C30 — GoodWe on-grid trifásico 25kW</option>
-<option data-cat="Inversores" value="Inversores|||GW30K-SDT-C30|||GoodWe on-grid trifásico 30kW">GW30K-SDT-C30 — GoodWe on-grid trifásico 30kW</option>
-<option data-cat="Inversores" value="Inversores|||GW33K-SDT-C30|||GoodWe on-grid trifásico 33kW">GW33K-SDT-C30 — GoodWe on-grid trifásico 33kW</option>
-<option data-cat="Inversores" value="Inversores|||GW36K-SDT-C30|||GoodWe on-grid trifásico 36kW">GW36K-SDT-C30 — GoodWe on-grid trifásico 36kW</option>
-<option data-cat="Inversores" value="Inversores|||GW60KS-MT|||GoodWe on-grid trifásico 60kW">GW60KS-MT — GoodWe on-grid trifásico 60kW</option>
-<option data-cat="Inversores" value="Inversores|||GW75K-SMT|||GoodWe on-grid trifásico 75kW">GW75K-SMT — GoodWe on-grid trifásico 75kW</option>
-<option data-cat="Inversores" value="Inversores|||GW80K-SMT|||GoodWe on-grid trifásico 80kW">GW80K-SMT — GoodWe on-grid trifásico 80kW</option>
-<option data-cat="Inversores" value="Inversores|||GW100K-GT|||GoodWe on-grid trifásico 100kW">GW100K-GT — GoodWe on-grid trifásico 100kW</option>
-<option data-cat="Inversores" value="Inversores|||GW110K-GT|||GoodWe on-grid trifásico 110kW">GW110K-GT — GoodWe on-grid trifásico 110kW</option>
-<option data-cat="Inversores" value="Inversores|||GW125K-GT|||GoodWe on-grid trifásico 125kW">GW125K-GT — GoodWe on-grid trifásico 125kW</option>
-<option data-cat="Inversores" value="Inversores|||GW8000-ET-20 Híbrido FLEX|||GoodWe híbrido trifásico 8kW">GW8000-ET-20 Híbrido FLEX — GoodWe híbrido trifásico 8kW</option>
-<option data-cat="Inversores" value="Inversores|||GW10K-ET-L-G10|||GoodWe híbrido trifásico 10kW">GW10K-ET-L-G10 — GoodWe híbrido trifásico 10kW</option>
-<option data-cat="Inversores" value="Inversores|||GW12K-ET-20 Híbrido FLEX|||GoodWe híbrido trifásico 12kW FLEX">GW12K-ET-20 Híbrido FLEX — GoodWe híbrido trifásico 12kW FLEX</option>
-<option data-cat="Inversores" value="Inversores|||GW12K-ET-20|||GoodWe híbrido trifásico 12kW">GW12K-ET-20 — GoodWe híbrido trifásico 12kW</option>
-<option data-cat="Inversores" value="Inversores|||GW15K-ET-20 Híbrido FLEX|||GoodWe híbrido trifásico 15kW FLEX">GW15K-ET-20 Híbrido FLEX — GoodWe híbrido trifásico 15kW FLEX</option>
-<option data-cat="Inversores" value="Inversores|||GW15K-ET-20|||GoodWe híbrido trifásico 15kW">GW15K-ET-20 — GoodWe híbrido trifásico 15kW</option>
-<option data-cat="Inversores" value="Inversores|||GW15K-ET-L-G10|||GoodWe híbrido trifásico 15kW">GW15K-ET-L-G10 — GoodWe híbrido trifásico 15kW</option>
-<option data-cat="Inversores" value="Inversores|||GW20K-ET Híbrido FLEX|||GoodWe híbrido trifásico 20kW">GW20K-ET Híbrido FLEX — GoodWe híbrido trifásico 20kW</option>
-<option data-cat="Inversores" value="Inversores|||GW30K-ET Híbrido FLEX|||GoodWe híbrido trifásico 30kW">GW30K-ET Híbrido FLEX — GoodWe híbrido trifásico 30kW</option>
-<option data-cat="Inversores" value="Inversores|||GW50K-ET-10|||GoodWe híbrido trifásico 50kW">GW50K-ET-10 — GoodWe híbrido trifásico 50kW</option>
-<option data-cat="Inversores" value="Inversores|||GW100K-ET-G10|||GoodWe híbrido trifásico 100kW">GW100K-ET-G10 — GoodWe híbrido trifásico 100kW</option>
-<option data-cat="Inversores" value="Inversores|||SPF 3000 TL HVM 24|||Growatt off-grid 3kW 24V">SPF 3000 TL HVM 24 — Growatt off-grid 3kW 24V</option>
-<option data-cat="Inversores" value="Inversores|||SPF 3000 TL HVM 48|||Growatt off-grid 3kW 48V">SPF 3000 TL HVM 48 — Growatt off-grid 3kW 48V</option>
-<option data-cat="Inversores" value="Inversores|||SPF 6000 ES Plus|||Growatt off-grid 6kW">SPF 6000 ES Plus — Growatt off-grid 6kW</option>
-<option data-cat="Inversores" value="Inversores|||J6500HC|||JSD Solar off-grid monofásico 6.5kW">J6500HC — JSD Solar off-grid monofásico 6.5kW</option>
-</optgroup>
-<optgroup label="Baterías">
-<option data-cat="Baterías" value="Baterías|||LX U5.0-30|||GoodWe batería LiFePO4 baja tensión 5.0kWh">LX U5.0-30 — GoodWe batería LiFePO4 baja tensión 5.0kWh</option>
-<option data-cat="Baterías" value="Baterías|||GW14.3-BAT-LV-G10|||GoodWe batería LiFePO4 baja tensión 14.3kWh">GW14.3-BAT-LV-G10 — GoodWe batería LiFePO4 baja tensión 14.3kWh</option>
-<option data-cat="Baterías" value="Baterías|||LX D5.0-10|||GoodWe batería LiFePO4 alta tensión 5.0kWh">LX D5.0-10 — GoodWe batería LiFePO4 alta tensión 5.0kWh</option>
-<option data-cat="Baterías" value="Baterías|||GW61.4-BAT-AC-G10|||GoodWe batería HV 61.4kWh">GW61.4-BAT-AC-G10 — GoodWe batería HV 61.4kWh</option>
-<option data-cat="Baterías" value="Baterías|||GW102.4-BAT-AC-G10|||GoodWe batería HV 102.4kWh">GW102.4-BAT-AC-G10 — GoodWe batería HV 102.4kWh</option>
-<option data-cat="Baterías" value="Baterías|||GW112.6-BAT-AC-G10|||GoodWe batería HV 112.6kWh">GW112.6-BAT-AC-G10 — GoodWe batería HV 112.6kWh</option>
-<option data-cat="Baterías" value="Baterías|||51.2NESR100|||Narada batería LFP 51.2V 5.12kWh">51.2NESR100 — Narada batería LFP 51.2V 5.12kWh</option>
-<option data-cat="Baterías" value="Baterías|||RT12100G31|||Pylontech batería LFP 12.8V 100Ah">RT12100G31 — Pylontech batería LFP 12.8V 100Ah</option>
-<option data-cat="Baterías" value="Baterías|||US5000|||Pylontech batería LFP 48V 4.8kWh">US5000 — Pylontech batería LFP 48V 4.8kWh</option>
-<option data-cat="Baterías" value="Baterías|||UF5000|||Pylontech batería LFP 51.2V 5.12kWh">UF5000 — Pylontech batería LFP 51.2V 5.12kWh</option>
-<option data-cat="Baterías" value="Baterías|||FIDUS - FB-L-5.12|||Pylontech Fidus batería LFP 51.2V 5.12kWh IP65">FIDUS - FB-L-5.12 — Pylontech Fidus batería LFP 51.2V 5.12kWh IP65</option>
-<option data-cat="Baterías" value="Baterías|||H48074|||Pylontech módulo de batería LFP alta tensión">H48074 — Pylontech módulo de batería LFP alta tensión</option>
-<option data-cat="Baterías" value="Baterías|||SC1000-100S|||Pylontech BMS para baterías H48074">SC1000-100S — Pylontech BMS para baterías H48074</option>
-<option data-cat="Baterías" value="Baterías|||J4U48100|||JSD Solar batería LFP rackeable 51.2V 5kWh">J4U48100 — JSD Solar batería LFP rackeable 51.2V 5kWh</option>
-</optgroup>
-<optgroup label="Protecciones">
-<option data-cat="Protecciones" value="Protecciones|||BHS-1/1 OL|||ZJBENY protección de sobrecarga PV 1 entrada / 1 salida">BHS-1/1 OL — ZJBENY protección de sobrecarga PV 1 entrada / 1 salida</option>
-<option data-cat="Protecciones" value="Protecciones|||BHS-1/1|||ZJBENY string box 1 entrada / 1 salida">BHS-1/1 — ZJBENY string box 1 entrada / 1 salida</option>
-<option data-cat="Protecciones" value="Protecciones|||BHS-2/1|||ZJBENY string box 2 entradas / 1 salida">BHS-2/1 — ZJBENY string box 2 entradas / 1 salida</option>
-<option data-cat="Protecciones" value="Protecciones|||BHS-4/2|||ZJBENY string box 4 entradas / 2 salidas">BHS-4/2 — ZJBENY string box 4 entradas / 2 salidas</option>
-<option data-cat="Protecciones" value="Protecciones|||BYT.2-32|||ZJBENY seccionador rotativo CC 1200V 32A">BYT.2-32 — ZJBENY seccionador rotativo CC 1200V 32A</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1H-63 2P|||ZJBENY seccionador basculante CC 2 polos">BB1H-63 2P — ZJBENY seccionador basculante CC 2 polos</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1H-63 4P 40A|||ZJBENY seccionador basculante CC 4 polos 40A">BB1H-63 4P 40A — ZJBENY seccionador basculante CC 4 polos 40A</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1H-63 4P 63A|||ZJBENY seccionador basculante CC 4 polos 63A">BB1H-63 4P 63A — ZJBENY seccionador basculante CC 4 polos 63A</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1-63-2P|||ZJBENY interruptor termomagnético CC 2 polos">BB1-63-2P — ZJBENY interruptor termomagnético CC 2 polos</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1-63-4P|||ZJBENY interruptor termomagnético CC 4 polos">BB1-63-4P — ZJBENY interruptor termomagnético CC 4 polos</option>
-<option data-cat="Protecciones" value="Protecciones|||BB2-40-2P|||ZJBENY interruptor termomagnético CC 40A 2 polos">BB2-40-2P — ZJBENY interruptor termomagnético CC 40A 2 polos</option>
-<option data-cat="Protecciones" value="Protecciones|||BDM 125|||ZJBENY interruptor termomagnético CC 125A">BDM 125 — ZJBENY interruptor termomagnético CC 125A</option>
-<option data-cat="Protecciones" value="Protecciones|||BDM 125 IP65|||ZJBENY interruptor termomagnético CC 125A IP65">BDM 125 IP65 — ZJBENY interruptor termomagnético CC 125A IP65</option>
-<option data-cat="Protecciones" value="Protecciones|||BDM 250|||ZJBENY interruptor termomagnético CC 250A">BDM 250 — ZJBENY interruptor termomagnético CC 250A</option>
-<option data-cat="Protecciones" value="Protecciones|||BDM 250 IP65|||ZJBENY interruptor termomagnético CC 250A IP65">BDM 250 IP65 — ZJBENY interruptor termomagnético CC 250A IP65</option>
-<option data-cat="Protecciones" value="Protecciones|||BUD-40-2|||ZJBENY descargador CC 2 polos tipo 2">BUD-40-2 — ZJBENY descargador CC 2 polos tipo 2</option>
-<option data-cat="Protecciones" value="Protecciones|||BUD-40-3|||ZJBENY descargador CC 3 polos tipo 2">BUD-40-3 — ZJBENY descargador CC 3 polos tipo 2</option>
-<option data-cat="Protecciones" value="Protecciones|||BUD-1500|||ZJBENY descargador CC 1500V tipo 2">BUD-1500 — ZJBENY descargador CC 1500V tipo 2</option>
-<option data-cat="Protecciones" value="Protecciones|||BR-30|||ZJBENY base portafusible FV unipolar">BR-30 — ZJBENY base portafusible FV unipolar</option>
-<option data-cat="Protecciones" value="Protecciones|||OSVP_30L|||ZJBENY base portafusible FV 1500V">OSVP_30L — ZJBENY base portafusible FV 1500V</option>
-<option data-cat="Protecciones" value="Protecciones|||OSVP30 15A|||ZJBENY fusible gPV 1000VDC 15A">OSVP30 15A — ZJBENY fusible gPV 1000VDC 15A</option>
-<option data-cat="Protecciones" value="Protecciones|||OSVP30 20A|||ZJBENY fusible gPV 1000VDC 20A">OSVP30 20A — ZJBENY fusible gPV 1000VDC 20A</option>
-<option data-cat="Protecciones" value="Protecciones|||OSVP30L 15A|||ZJBENY fusible gPV 1500VDC 15A">OSVP30L 15A — ZJBENY fusible gPV 1500VDC 15A</option>
-<option data-cat="Protecciones" value="Protecciones|||OSVP30L 20A|||ZJBENY fusible gPV 1500VDC 20A">OSVP30L 20A — ZJBENY fusible gPV 1500VDC 20A</option>
-<option data-cat="Protecciones" value="Protecciones|||BUA-40-2P|||ZJBENY descargador CA 2 polos tipo 2">BUA-40-2P — ZJBENY descargador CA 2 polos tipo 2</option>
-<option data-cat="Protecciones" value="Protecciones|||BUA-40-4P|||ZJBENY descargador CA 3 polos tipo 2">BUA-40-4P — ZJBENY descargador CA 3 polos tipo 2</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1LE-63 2P 25A 30mA|||ZJBENY disyuntor diferencial CA 2P 25A">BB1LE-63 2P 25A 30mA — ZJBENY disyuntor diferencial CA 2P 25A</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1LE-63 2P 40A 30mA|||ZJBENY disyuntor diferencial CA 2P 40A">BB1LE-63 2P 40A 30mA — ZJBENY disyuntor diferencial CA 2P 40A</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1LE-63 4P 40A 30mA|||ZJBENY disyuntor diferencial CA 4P 40A">BB1LE-63 4P 40A 30mA — ZJBENY disyuntor diferencial CA 4P 40A</option>
-<option data-cat="Protecciones" value="Protecciones|||BB1LE-63 4P 63A 100mA|||ZJBENY disyuntor diferencial CA 4P 63A">BB1LE-63 4P 63A 100mA — ZJBENY disyuntor diferencial CA 4P 63A</option>
-</optgroup>
-<optgroup label="Cable solar">
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 4mm2 - Negro - 100m|||Winpower cable solar 4mm² negro rollo 100m">Cable FV 4mm2 - Negro - 100m — Winpower cable solar 4mm² negro rollo 100m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 4mm2 - Rojo - 100m|||Winpower cable solar 4mm² rojo rollo 100m">Cable FV 4mm2 - Rojo - 100m — Winpower cable solar 4mm² rojo rollo 100m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 4mm2 - Negro - 250m|||Winpower cable solar 4mm² negro rollo 250m">Cable FV 4mm2 - Negro - 250m — Winpower cable solar 4mm² negro rollo 250m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 4mm2 - Rojo - 250m|||Winpower cable solar 4mm² rojo rollo 250m">Cable FV 4mm2 - Rojo - 250m — Winpower cable solar 4mm² rojo rollo 250m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 4mm2 - Negro - 1000m|||Winpower cable solar 4mm² negro rollo 1000m">Cable FV 4mm2 - Negro - 1000m — Winpower cable solar 4mm² negro rollo 1000m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 4mm2 - Rojo - 1000m|||Winpower cable solar 4mm² rojo rollo 1000m">Cable FV 4mm2 - Rojo - 1000m — Winpower cable solar 4mm² rojo rollo 1000m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 6mm2 - Negro - 100m|||Winpower cable solar 6mm² negro rollo 100m">Cable FV 6mm2 - Negro - 100m — Winpower cable solar 6mm² negro rollo 100m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 6mm2 - Rojo - 100m|||Winpower cable solar 6mm² rojo rollo 100m">Cable FV 6mm2 - Rojo - 100m — Winpower cable solar 6mm² rojo rollo 100m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 6mm2 - Negro - 250m|||Winpower cable solar 6mm² negro rollo 250m">Cable FV 6mm2 - Negro - 250m — Winpower cable solar 6mm² negro rollo 250m</option>
-<option data-cat="Cable solar" value="Cable solar|||Cable FV 6mm2 - Rojo - 250m|||Winpower cable solar 6mm² rojo rollo 250m">Cable FV 6mm2 - Rojo - 250m — Winpower cable solar 6mm² rojo rollo 250m</option>
-</optgroup>
-<optgroup label="Accesorios">
-<option data-cat="Accesorios" value="Accesorios|||CT90-5|||GoodWe transformador de corriente 90A cable 5m">CT90-5 — GoodWe transformador de corriente 90A cable 5m</option>
-<option data-cat="Accesorios" value="Accesorios|||CT90-30|||GoodWe transformador de corriente 90A cable 30m">CT90-30 — GoodWe transformador de corriente 90A cable 30m</option>
-<option data-cat="Accesorios" value="Accesorios|||CT250-3020|||GoodWe transformador de corriente 250A ventana 30x20mm">CT250-3020 — GoodWe transformador de corriente 250A ventana 30x20mm</option>
-<option data-cat="Accesorios" value="Accesorios|||CT250-6040|||GoodWe transformador de corriente 250A ventana 60x40mm">CT250-6040 — GoodWe transformador de corriente 250A ventana 60x40mm</option>
-<option data-cat="Accesorios" value="Accesorios|||CT1000-8040|||GoodWe transformador de corriente 1000A ventana 80x40mm">CT1000-8040 — GoodWe transformador de corriente 1000A ventana 80x40mm</option>
-<option data-cat="Accesorios" value="Accesorios|||GM 3000|||GoodWe medidor inteligente trifásico con 3 TC">GM 3000 — GoodWe medidor inteligente trifásico con 3 TC</option>
-<option data-cat="Accesorios" value="Accesorios|||GM330|||GoodWe medidor inteligente trifásico sin TC">GM330 — GoodWe medidor inteligente trifásico sin TC</option>
-<option data-cat="Accesorios" value="Accesorios|||GM3000C|||GoodWe medidor inteligente trifásico sin TC">GM3000C — GoodWe medidor inteligente trifásico sin TC</option>
-<option data-cat="Accesorios" value="Accesorios|||HK 3000 (16mm, 120A)|||GoodWe medidor inteligente trifásico Wi-Fi/LAN">HK 3000 (16mm, 120A) — GoodWe medidor inteligente trifásico Wi-Fi/LAN</option>
-<option data-cat="Accesorios" value="Accesorios|||HK 3000 (24mm, 200A)|||GoodWe medidor inteligente trifásico Wi-Fi/LAN">HK 3000 (24mm, 200A) — GoodWe medidor inteligente trifásico Wi-Fi/LAN</option>
-<option data-cat="Accesorios" value="Accesorios|||HK 1000 (16mm, 120A)|||GoodWe medidor inteligente monofásico Wi-Fi/LAN">HK 1000 (16mm, 120A) — GoodWe medidor inteligente monofásico Wi-Fi/LAN</option>
-<option data-cat="Accesorios" value="Accesorios|||SEC1000|||GoodWe medidor inteligente para monitoreo y control de exportación">SEC1000 — GoodWe medidor inteligente para monitoreo y control de exportación</option>
-<option data-cat="Accesorios" value="Accesorios|||EZLink|||GoodWe dongle Wi-Fi para paralelismo ES G2 &amp; ES Uniq">EZLink — GoodWe dongle Wi-Fi para paralelismo ES G2 &amp; ES Uniq</option>
-<option data-cat="Accesorios" value="Accesorios|||EZLink3000|||GoodWe dongle Wi-Fi para paralelismo y monitoreo ET 15-30K">EZLink3000 — GoodWe dongle Wi-Fi para paralelismo y monitoreo ET 15-30K</option>
-<option data-cat="Accesorios" value="Accesorios|||STS200-80-10|||GoodWe interruptor de transferencia automática ET 40-50K">STS200-80-10 — GoodWe interruptor de transferencia automática ET 40-50K</option>
-<option data-cat="Accesorios" value="Accesorios|||GW125K-STS-G10|||GoodWe interruptor de transferencia automática ET 50-100K">GW125K-STS-G10 — GoodWe interruptor de transferencia automática ET 50-100K</option>
-<option data-cat="Accesorios" value="Accesorios|||Cód. Activ. Bat. GW….-ET-20|||GoodWe código para activación de ES G2 Híbrido FLEX">Cód. Activ. Bat. GW….-ET-20 — GoodWe código para activación de ES G2 Híbrido FLEX</option>
-<option data-cat="Accesorios" value="Accesorios|||Acc de pared Lynx D|||GoodWe accesorio de pared para Lynx D">Acc de pared Lynx D — GoodWe accesorio de pared para Lynx D</option>
-<option data-cat="Accesorios" value="Accesorios|||Base para Lynx D|||GoodWe base de montaje en piso para Lynx D">Base para Lynx D — GoodWe base de montaje en piso para Lynx D</option>
-<option data-cat="Accesorios" value="Accesorios|||Kit cables 51.2NESR100 - 1m|||Narada par de cables de potencia 25mm² 1m">Kit cables 51.2NESR100 - 1m — Narada par de cables de potencia 25mm² 1m</option>
-<option data-cat="Accesorios" value="Accesorios|||Kit cables 51.2NESR100 - 0.6m|||Narada par de cables de potencia 25mm² 0.6m">Kit cables 51.2NESR100 - 0.6m — Narada par de cables de potencia 25mm² 0.6m</option>
-<option data-cat="Accesorios" value="Accesorios|||Soporte 51.2NESR100|||Narada soportes para batería 51.2NESR100">Soporte 51.2NESR100 — Narada soportes para batería 51.2NESR100</option>
-<option data-cat="Accesorios" value="Accesorios|||Soporte US2|||Pylontech soporte para US2000">Soporte US2 — Pylontech soporte para US2000</option>
-<option data-cat="Accesorios" value="Accesorios|||Soporte US3|||Pylontech soporte para US3000/3000C">Soporte US3 — Pylontech soporte para US3000/3000C</option>
-<option data-cat="Accesorios" value="Accesorios|||Soporte US5|||Pylontech soporte para US5000">Soporte US5 — Pylontech soporte para US5000</option>
-<option data-cat="Accesorios" value="Accesorios|||Kit cables US|||Pylontech kit cables potencia y comunicación">Kit cables US — Pylontech kit cables potencia y comunicación</option>
-<option data-cat="Accesorios" value="Accesorios|||Shine WiFi Module|||Growatt módulo Wi-Fi">Shine WiFi Module — Growatt módulo Wi-Fi</option>
-<option data-cat="Accesorios" value="Accesorios|||Wi-Fi Plug Pro 05|||JSD Solar módulo Wi-Fi">Wi-Fi Plug Pro 05 — JSD Solar módulo Wi-Fi</option>
-<option data-cat="Accesorios" value="Accesorios|||Wi-Fi Plug Pro|||JSD Solar módulo Wi-Fi">Wi-Fi Plug Pro — JSD Solar módulo Wi-Fi</option>
-<option data-cat="Accesorios" value="Accesorios|||QC4.10-cd|||QC Solar par MC4 macho/hembra">QC4.10-cd — QC Solar par MC4 macho/hembra</option>
-<option data-cat="Accesorios" value="Accesorios|||QC4.Y|||QC Solar par MC4 tipo branch 2 entradas / 1 salida">QC4.Y — QC Solar par MC4 tipo branch 2 entradas / 1 salida</option>
-</optgroup>
-
+              <select id="producto" onchange="updateProductInfo()" disabled>
+                <option value="">Cargando catálogo TEDLE…</option>
               </select>
-              <div id="productInfo" class="product-info">El desplegable ya viene cargado. También podés filtrar por categoría con los botones de arriba.</div>
+              <div id="catalogStatus" class="product-info" role="status" aria-live="polite"></div>
+              <div id="productInfo" class="product-info">Cargando productos…</div>
             </div>
             <div><label>Cantidad</label><input id="qty" type="number" min="1" step="1" value="1"></div>
             <div><label>Observación del ítem</label><input id="itemObs" placeholder="Opcional"></div>
           </div>
           <div class="actions">
-            <button type="button" class="primary" onclick="addItem()">Agregar al carrito</button>
+            <button type="button" class="primary" id="addProduct" onclick="addItem()" disabled>Agregar al carrito</button>
             <button type="button" class="secondary" onclick="clearItem()">Limpiar</button>
           </div>
         </div>
@@ -298,11 +163,23 @@ button{border:0;border-radius:10px;padding:11px 15px;font-weight:900;cursor:poin
 <script>
 const WHATSAPP_NUMBER = "5491140289444";
 let ITEMS = [];
-const ALL_OPTIONS_HTML = document.getElementById("producto").innerHTML;
+let CATALOG = [];
+let currentCategory = "Todos";
+let catalogReady = false;
+
+const classify = (p)=>{
+ const cat=p.categoria.toUpperCase(),model=p.modelo.toUpperCase();
+ if(p.marca==="RISEN")return "Paneles";
+ if(/^(ACCESORIOS|CONECTORES|ESTRUCTURAS)/.test(cat)||/^(CÓDIGO DE ACTIVACIÓN|KIT CABLES|SOPORTE|ACC DE PARED|BASE PARA|SC1000)/.test(model))return "Accesorios";
+ if(cat.startsWith("INVERSORES"))return "Inversores";
+ if(cat.startsWith("BATERÍAS")||cat.startsWith("BAJA TENSIÓN"))return "Baterías";
+ if(cat==="CABLE FV")return "Cable solar";
+ if(/^(STRING BOX|SECCIONADORES|INTERRUPTORES|DESCARGADORES|FUSIBLES|DISYUNTOR)/.test(cat))return "Protecciones";
+ return "Accesorios";
+};
 
 function parseValue(value) {
-  const parts = value.split("|||");
-  return {cat: parts[0] || "", model: parts[1] || "", desc: parts[2] || ""};
+  return JSON.parse(value);
 }
 
 function updateProductInfo() {
@@ -313,27 +190,73 @@ function updateProductInfo() {
     return;
   }
   const p = parseValue(value);
-  info.innerHTML = "<strong>" + p.model + "</strong> · " + p.cat + "<br>" + p.desc;
+  const name = document.createElement("strong");
+  name.textContent = p.model;
+  info.replaceChildren(name, document.createTextNode(" · " + p.cat), document.createElement("br"), document.createTextNode(p.desc));
 }
 
 function filterProducts(category, btn) {
-  document.querySelectorAll(".badge").forEach(b => b.classList.remove("active"));
-  if(btn) btn.classList.add("active");
-
-  const select = document.getElementById("producto");
-  select.innerHTML = ALL_OPTIONS_HTML;
-
-  if(category !== "Todos") {
-    Array.from(select.querySelectorAll("option")).forEach(opt => {
-      if(opt.value && opt.dataset.cat !== category) opt.remove();
-    });
-    Array.from(select.querySelectorAll("optgroup")).forEach(group => {
-      if(group.label !== category) group.remove();
-    });
+  currentCategory = category;
+  if(btn) {
+    document.querySelectorAll(".badge").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
   }
+  if(!catalogReady) return;
+  const select = document.getElementById("producto");
+  select.replaceChildren(new Option("Seleccionar producto", ""));
+  const groups = new Map();
+  const products = CATALOG.filter(p => category === "Todos" || p.cat === category);
+  for(const p of products) {
+    if(!groups.has(p.cat)) {
+      const group = document.createElement("optgroup");
+      group.label = p.cat;
+      groups.set(p.cat, group);
+      select.append(group);
+    }
+    const option = new Option(p.model + " — " + p.desc, JSON.stringify(p));
+    groups.get(p.cat).append(option);
+  }
+  select.disabled = !products.length;
+  document.getElementById("addProduct").disabled = !products.length;
+  document.getElementById("productInfo").textContent = products.length + " productos en " + (category === "Todos" ? "el catálogo" : category) + ". Seleccioná un modelo.";
+}
 
-  select.value = "";
-  document.getElementById("productInfo").textContent = category === "Todos" ? "Mostrando todos los productos." : "Filtro activo: " + category + ". Abrí el desplegable para seleccionar.";
+async function loadCatalog() {
+  const status = document.getElementById("catalogStatus");
+  const select = document.getElementById("producto");
+  catalogReady = false;
+  select.disabled = true;
+  document.getElementById("addProduct").disabled = true;
+  status.textContent = "Cargando catálogo oficial…";
+  try {
+    const response = await fetch("./catalogo.json", {cache: "no-store"});
+    if(!response.ok) throw new Error("HTTP " + response.status);
+    const data = await response.json();
+    if(!Array.isArray(data.productos) || !data.productos.length ||
+       data.productos.some(p => !p || ["marca","categoria","modelo","descripcion"].some(k => typeof p[k] !== "string") || !p.modelo.trim() || !p.marca.trim())) throw new Error("Catálogo inválido");
+    CATALOG = data.productos.map(p => ({
+      cat: classify(p), model: p.modelo, desc: p.marca + " — " + p.descripcion
+    }));
+    catalogReady = true;
+    status.textContent = CATALOG.length + " productos · " + new Set(data.productos.map(p => p.marca)).size + " marcas" +
+      (/^\d{4}-\d{2}-\d{2}$/.test(data.fecha || "") ? " · Catálogo del " + data.fecha.split("-").reverse().join("/") : "") +
+      " · Disponibilidad a confirmar.";
+    filterProducts(currentCategory);
+  } catch(error) {
+    status.textContent = "No se pudo cargar el catálogo. ";
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.className = "secondary";
+    retry.textContent = "Reintentar";
+    retry.onclick = loadCatalog;
+    status.append(retry);
+    select.replaceChildren(new Option("Catálogo no disponible", ""));
+    document.getElementById("productInfo").textContent = "Reintentá la carga para seleccionar productos.";
+  }
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
 }
 
 function clearItem() {
@@ -345,14 +268,14 @@ function clearItem() {
 
 function addItem() {
   const value = document.getElementById("producto").value;
-  const qty = parseInt(document.getElementById("qty").value || "0", 10);
+  const qty = Number(document.getElementById("qty").value || "0");
   const obs = document.getElementById("itemObs").value.trim();
 
   if(!value) {
     alert("Seleccioná un producto del desplegable.");
     return;
   }
-  if(!qty || qty < 1) {
+  if(!Number.isSafeInteger(qty) || qty < 1) {
     alert("Ingresá una cantidad válida.");
     return;
   }
@@ -376,9 +299,9 @@ function renderItems() {
   }
   body.innerHTML = ITEMS.map((item, index) => `
     <tr>
-      <td>${item.cat}</td>
-      <td><strong>${item.model}</strong>${item.obs ? '<br><span class="product-info">Obs: '+item.obs+'</span>' : ''}</td>
-      <td>${item.desc}</td>
+      <td>${escapeHTML(item.cat)}</td>
+      <td><strong>${escapeHTML(item.model)}</strong>${item.obs ? '<br><span class="product-info">Obs: '+escapeHTML(item.obs)+'</span>' : ''}</td>
+      <td>${escapeHTML(item.desc)}</td>
       <td>${item.qty}</td>
       <td><button type="button" class="danger" onclick="removeItem(${index})">Quitar</button></td>
     </tr>
@@ -476,6 +399,7 @@ function sendWhatsApp() {
   const url = "https://api.whatsapp.com/send?phone=" + WHATSAPP_NUMBER + "&text=" + encodeURIComponent(summary);
   window.location.href = url;
 }
+loadCatalog();
 </script>
 </body>
 </html>
