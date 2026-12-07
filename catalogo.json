@@ -1,0 +1,810 @@
+{
+  "version": 1,
+  "fecha": "2026-12-07",
+  "productos": [
+    {
+      "marca": "RISEN",
+      "categoria": "",
+      "modelo": "RSM132-11-625-BNDG",
+      "descripcion": "Panel Solar Fotovoltaico Bifacial tipo N TOPCon - doble vidrio - marco 30mm (Serie RSM132-11-610-635BNDG) 132 celdas 625Wp - Voc 49.27 V - Isc 16.10 A - 2382×1134×30 mm - 32.5 kg / 36 unidades por pallet"
+    },
+    {
+      "marca": "RISEN",
+      "categoria": "",
+      "modelo": "RSM132-8-720-BHDG",
+      "descripcion": "Panel Solar Fotovoltaico Bifacial tipo N HJT - Heterojunction Hyper-ion (patentado RISEN) 132 celdas 720Wp - Voc 50.18 V - Isc 18.19A / Venta por pallet cerrado - 33 unidades por pallet"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID MONOFÁSICOS",
+      "modelo": "GW3300-XS-30",
+      "descripcion": "3.3kW . 220V . WI-FI . Interruptor DC . DPS: III . AFCI . Display . IP66 . Oversize CC: 1 . MPPTs / Ent por MPPT: 1/1 . Tensión Start MPPT: 50 Vdc . Imp:16A . Garantía 10 años"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID MONOFÁSICOS",
+      "modelo": "GW5K-DNS-G40",
+      "descripcion": "5kW . On-grid . 220V . WI-FI . Interruptor DC . DPS: II . AFCI . Display . IP66 . Oversize CC: 1 . MPPTs / Ent por MPPT: 2/1 . Tensión Start MPPT: 50 Vdc . Imp:20A . Garantía 10 años"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS MONOFÁSICOS",
+      "modelo": "GW3000-ES-20",
+      "descripcion": "3kW . Híbrido . 220V . WI-FI . Interruptor DC . DPS: II . IP65 . Oversize CC: 0.8 . MPPTs / Ent por MPPT: 2/1 . Tensión Start MPPT: 60 Vdc . Imp:16A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS MONOFÁSICOS",
+      "modelo": "GW6000-ES-20",
+      "descripcion": "6kW . Híbrido . 220V . WI-FI . Interruptor DC . DPS: II . IP65 . Oversize CC: 0.8 . MPPTs / Ent por MPPT: 2/1 . Tensión Start MPPT: 60 Vdc . Imp:16A . Garantía: 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS MONOFÁSICOS",
+      "modelo": "Código de activación GW….-ES-20 [Híbrido FLEX]",
+      "descripcion": "Código para activación de ES G2 Híbrido FLEX"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS MONOFÁSICOS",
+      "modelo": "GW3000-ES-C10",
+      "descripcion": "3kW . Híbrido . 220V . WI-FI . Interruptor DC . DPS: III . AFCI . Display . IP66 . Oversize CC: 1 . MPPTs / Ent por MPPT: 2/2-1 . Tensión Start MPPT: 58 Vdc . Imp:16A . Garantía 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS MONOFÁSICOS",
+      "modelo": "GW5000-ES-C10",
+      "descripcion": "5kW . Híbrido . 220V . WI-FI . Interruptor DC . DPS: III . AFCI . Display . IP66 . Oversize CC: 1 . MPPTs / Ent por MPPT: 2/2-1 . Tensión Start MPPT: 58 Vdc . Imp:16A . Garantía 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS MONOFÁSICOS",
+      "modelo": "GW8000-ES-C10",
+      "descripcion": "8kW . Híbrido . 220V . WI-FI . Interruptor DC . DPS: III . Display . IP66 . Oversize CC: 1 . MPPTs / Ent por MPPT: 2/2-1 . Tensión Start MPPT: 58 Vdc . Imp:16A . Entrada grupo electrógeno . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS MONOFÁSICOS",
+      "modelo": "GW10K-ES-C10",
+      "descripcion": "10kW . Híbrido . 220V . WI-FI . Interruptor DC . DPS: III . AFCI . Display . IP66 . Oversize CC: 1 . MPPTs / Ent por MPPT: 2/2 . Tensión Start MPPT: 58 Vdc . Imp:16A . Garantía 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW10K-SDT-30",
+      "descripcion": "10kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: III . Display: No . IP66 . Oversize CC: 0.8 . MPPTs / ENT por MPPT: 2/1 . Tensión Start MPPT: 160 Vdc . Imp:22A . Garantía: 10 años . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW15K-SDT-30",
+      "descripcion": "15kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: III . Display: No . IP66 . Oversize CC: 0.8 . MPPTs / ENT por MPPT: 2/1 . Tensión Start MPPT: 160 Vdc . Imp:22A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW20K-SDT-30",
+      "descripcion": "20kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: III . Display: No . IP66 . Oversize CC: 0.8 . MPPTs / ENT por MPPT: 2/2-1 . Tensión Start MPPT: 160 Vdc . Imp:16/22A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW25K-SDT-C30",
+      "descripcion": "25kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: III . AFCI . IP66 . Oversize CC: 0.8 . MPPTs / ENT por MPPT: 2/2-1 . Tensión Start MPPT: 160 Vdc . Imp:21/22A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW30K-SDT-C30",
+      "descripcion": "30kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: II . AFCI . IP66 . Oversize CC: 0.8 . MPPTs / ENT por MPPT: 3/2 . Tensión Start MPPT: 160 Vdc . Imp:21/16A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW33K-SDT-C30",
+      "descripcion": "33kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: II . AFCI . IP66 . Oversize CC: 0.8 . MPPTs / ENT por MPPT: 3/2 . Tensión Start MPPT: 160 Vdc . Imp:21/16A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW36K-SDT-C30",
+      "descripcion": "36kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: II . AFCI . IP66 . Oversize CC: 0.8 . MPPTs / ENT por MPPT: 3/2 . Tensión Start MPPT: 160 Vdc . Imp:21/16A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW50K-SDT-C30",
+      "descripcion": "50kW . On-grid . 380/400V . WI-FI . Interruptor DC . DPS: II . IP66 . Oversize CC: 0.8 . MPPTs / Ent por MPPT: 4/2 . Tensión Start MPPT: 160 Vdc . Imp:20A . Garantía 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW60KS-MT",
+      "descripcion": "60kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: II . AFCI . IP65 . Oversize CC: 0.5 . MPPTs / ENT por MPPT: 6/2 . Tensión Start MPPT: 180 Vdc . Imp:15A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW75K-SMT",
+      "descripcion": "75kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: II . AFCI . Plateado . IP66 . Oversize CC: 0.8 . MPPTs / ENT por MPPT: 6/2 . Tensión Start MPPT: 200 Vdc . Imp:21A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW100K-GT",
+      "descripcion": "100kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: II . AFCI - Plateado . IP66 . Oversize CC: 0.5 . MPPTs / ENT por MPPT: 8/2 . Tensión Start MPPT: 200 Vdc . Imp:21A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW110K-GT",
+      "descripcion": "110kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: II . AFCI - Plateado . IP66 . Oversize CC: 0.5 . MPPTs / ENT por MPPT: 10/2 . Tensión Start MPPT: 200 Vdc . Imp:21A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW125K-GT",
+      "descripcion": "125kW . On-grid . 380/400V . WI-FI . Interruptor . DPS: II . AFCI - Plateado . IP66 . Oversize CC: 0.5 . MPPTs / ENT por MPPT: 10/2 . Tensión Start MPPT: 200 Vdc . Imp:21A . Garantía: 10 años (5+*5) . ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES ON-GRID TRIFÁSICOS",
+      "modelo": "GW150K-GT-G10",
+      "descripcion": "150kW . On-grid . 380V . WI-FI . Interruptor DC . DPS: II . AFCI . IP66 . Oversize CC: 0.5 . MPPTs / Ent por MPPT: 10/2 . Tensión Start MPPT: 200 Vdc . Imp:21A . Garantía 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW8000-ET-20 Híbrido FLEX",
+      "descripcion": "Trifásico . 8kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . IP66 . Oversize CC: 0.5 . MPPTs / Ent. por MPPT: 2/1 . Tensión Start MPPT: 150 Vdc . Imp: 16A . Garantía: 10 años (5+5) . 1 entrada para batería: hasta 230 kWh con Lynx F G2, hasta 40 kWh con Lynx D"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW10K-ET-L-G10",
+      "descripcion": "10kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . Display . IP65 . Oversize CC: 1 . MPPTs / ENT por MPPT: 3/1 . Tensión Start MPPT: 180 Vdc . Imp:20A . Admite bat. litio AT .Garantía: 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW12K-ET-20 Híbrido FLEX",
+      "descripcion": "Trifásico . 12kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . IP66 . Oversize CC: 0.5 . MPPTs / Ent. por MPPT: 3/1 . Tensión Start MPPT: 150 Vdc . Imp: 16A . Garantía: 10 años (5+5) . 1 entrada para batería: hasta 230 kWh con Lynx F G2, hasta 40 kWh con Lynx D"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW12K-ET-20",
+      "descripcion": "Trifásico . 12kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . IP66 . Oversize CC: 0.5 . MPPTs / Ent. por MPPT: 3/1 . Tensión Start MPPT: 150 Vdc . Imp: 16A . Garantía: 10 años (5+5) . 1 entrada para batería: hasta 230 kWh con Lynx F G2, hasta 40 kWh con Lynx D"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW15K-ET-20 Híbrido FLEX",
+      "descripcion": "Trifásico . 15kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . IP66 . Oversize CC: 0.5 . MPPTs / Ent. por MPPT: 3/1 . Tensión Start MPPT: 150 Vdc . Imp: 16A . Garantía: 10 años (5+5) . 1 entrada para batería: hasta 230 kWh con Lynx F G2, hasta 40 kWh con Lynx D"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW15K-ET-20",
+      "descripcion": "Trifásico . 15kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . IP66 . Oversize CC: 0.5 . MPPTs / Ent. por MPPT: 3/1 . Tensión Start MPPT: 150 Vdc . Imp: 16A . Garantía: 10 años (5+5) . 1 entrada para batería: hasta 230 kWh con Lynx F G2, hasta 40 kWh con Lynx D"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW15K-ET-L-G10",
+      "descripcion": "15kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . Display . IP65 . Oversize CC: 1 . MPPTs / ENT por MPPT: 4/1 . Tensión Start MPPT: 180 Vdc . Imp:20A . Admite bat. litio AT .Garantía: 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW20K-ET-L-G10",
+      "descripcion": "20kW . Híbrido . 380/400V . WI-FI . Interruptor DC . DPS: II . Display . IP65 . Oversize CC: 1 . MPPTs / Ent por MPPT: 4/1 . Tensión Start MPPT: 180 Vdc . Imp:20A . Garantía 10 años (5+*5)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW20K-ET Híbrido FLEX",
+      "descripcion": "20kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . IP66 . Oversize CC: 0.5 . MPPTs / ENT por MPPT: 2/2 . Tensión Start MPPT: 200 Vdc . Imp:15A . Garantía: 10 años (5+*5) . 1 entrada para bateria [hasta 230 kWh cuando se usa bateria GoodWe Lynx F G2]"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW30K-ET Híbrido FLEX",
+      "descripcion": "30kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . IP66 . Oversize CC: 0.5 . MPPTs / ENT por MPPT: 3/2 . Tensión Start MPPT: 200 Vdc . Imp:15A . Garantía: 10 años (5+*5) . 2 entradas para baterias [hasta 460 kWh cuando se usa bateria GoodWe Lynx F G2]"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "Código de activación GW….-ET-20 [Híbrido FLEX]",
+      "descripcion": "Código para activación de ET G2 Híbrido FLEX"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "Código de activación GW….-ET [Híbrido FLEX] (GW20K/30K-ET)",
+      "descripcion": "Código para activación de ET Híbrido FLEX (GW20K/30K-ET)"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW50K-ET-10",
+      "descripcion": "50kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Blanco . IP66 . Oversize CC: 0.5 . MPPTs / ENT por MPPT: 4/2 . Tensión Start MPPT: 160 Vdc . Imp:21/16A . Garantía: 10 años (5+*5) *** NO TIENE SALIDA DE BACKUP [ES NECESARIO UTILIZAR STS BOX STS200-80-10 PARA BACKUP] *** ."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW100K-ET-G10",
+      "descripcion": "Trifásico . 100kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Plateado . IP66 . Oversize CC: 0.5 . MPPTs / Ent. por MPPT: 8/2 . Tensión Start MPPT: 200 Vdc . Imp: 21A . Garantía: 10 años (5+5) . *** SIN SALIDA DE BACKUP: requiere STS BOX GW125K-STS-G10 ***"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW100K-ETR-G10",
+      "descripcion": "Trifásico . 100kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Display . Plateado . IP66 . Oversize CC: 1 . MPPTs / Ent. por MPPT: 8/2 . Tensión Start MPPT: 200 Vdc . Imp: 21A . Garantía: 10 años (5+5) . *** SIN SALIDA DE BACKUP: requiere STS BOX GW125K-STS-G10 ***"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "INVERSORES HÍBRIDOS TRIFÁSICOS",
+      "modelo": "GW125K-ETR-G10",
+      "descripcion": "Trifásico . 125kW . Híbrido . 380/400V . WI-FI . Interruptor DC . SPD/DPS: II . AFCI . Display . Plateado . IP66 . Oversize CC: 1 . MPPTs / Ent. por MPPT: 10/2 . Tensión Start MPPT: 200 Vdc . Imp: 21A . Garantía: 10 años (5+5) . *** SIN SALIDA DE BACKUP: requiere STS BOX GW125K-STS-G10 ***"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "CT90-5",
+      "descripcion": "Transformador de Corriente [TC] para control de exportación de inversores on-grid monofásicos en redes monofásicas. Apertura 16 mm de diámetro, capacidad 90A y cable de 5m, Ipn: 90 A, Iout: 90 mA."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "CT250-3020",
+      "descripcion": "Transformador de Corriente [TC] - Ventana 30x20mm - Capacidad 250A"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "CT250-6040",
+      "descripcion": "Transformador de Corriente [TC] Ventana 60x40mm - Capacidad 250A"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "CT1000-8040",
+      "descripcion": "Transformador de Corriente [TC] Ventana 80x40mm - Capacidad 1000A"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "GM1000",
+      "descripcion": "Medidor inteligente monofásico GM1000 para control de exportación de inversores monofásicos on-grid . TC de apertura 16mm / 120A"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "GM 3000",
+      "descripcion": "Medidor Inteligente trifásico para control de exportación de inversor único on-grid . Inlcuye 3 transformadores de Corriente [TC] de abertura 16mm y capacidade de 120A"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "GM330",
+      "descripcion": "Medidor Inteligente trifásico para control de exportación de inversor trifásico único on-grid. No inlcuye transformadores de corriente [TC]. Compatible com TCs de hasta 5000A de relación /5"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "HK 1000 (16mm, 120A)",
+      "descripcion": "Kit medidor inteligente monofásico HK1000 con TC de apertura 16 mm / 120 A"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "GMK110",
+      "descripcion": "Medidor inteligente monofásico para control de exportación de un inversor monofásico on-grid . Incluye transformador de corriente [TC] de apertura 16 mm y 120 A"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "GMK330",
+      "descripcion": "Medidor inteligente trifásico para control de exportación de un inversor trifásico on-grid . Incluye 3 transformadores de corriente [TC] de apertura 16 mm y 120 A"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "HK 3000 (16mm, 120A)",
+      "descripcion": "Medidor Inteligente trifásico para monitoreo de consumo de cargas y/o control de exportación de inversor on-grid único. Inlcuye 3 Transformadores de Corrente [TC] de abertura 16mm y capacidad 120A. Conexión con ruteador: Wi-Fi e LAN"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "HK 3000 (24mm, 200A)",
+      "descripcion": "Medidor Inteligente trifásico para monitoreo de consumo de cargas y/o control de exportación de inversor on-grid único. Inlcuye 3 Transformadores de Corrente [TC] de abertura 16mm y capacidad 200A. Conexión con ruteador: Wi-Fi e LAN"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "SEC3000C",
+      "descripcion": "Medidor inteligente: monitoreo, control de exportación y factor de potencia de hasta 100 inversores on-grid (hasta 125 kW) . Conexión RS-485 a los inversores y LAN al router . 3 puertos RS485 + 2 Ethernet RJ45 10/100 Mbps . IP65 . Tensión CA de línea: 100-480 Vac"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "EZLink3000",
+      "descripcion": "Dongle de comunicación EZLink3000 con monitoreo para inversores ET de 15 a 30 kW"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "STS200-80-10",
+      "descripcion": "Interruptor de transferencia automática on-grid/off-grid. Compatible con inversores ET 40-50K. Conexiones: 1 entrada para inversor (80A), entrada/salida red CA, salida backup, entrada generador diésel. Conmutación: <10 ms. Cargas: 200A. Paralelo hasta 4 STS Box (incl. backup). IP66. Blanco."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "ACCESORIOS INVERSORES GOODWE",
+      "modelo": "GW125K-STS-G10",
+      "descripcion": "Interruptor de transferencia automática on-grid/off-grid para un único inversor ET 50-100K (GW100K/GW75K/GW80K-ET-G10 o GW50K-ET-L-G10). Conexiones: 1 entrada inversor (210A), entrada/salida red CA, salida backup, entrada generador. Conmutación: <4 ms. Cargas: 125kW (210A). Sin paralelo. IP54."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "BATERÍAS DE LITIO GOODWE BAJA TENSIÓN (51.2V)",
+      "modelo": "LX U5.0-30",
+      "descripcion": "Batería [51,2Vdc] de litio ferrofosfato [LiFePO4] standalone. Protección IP65. Capacidad: 5.0kWh . Con supresor de incendios y calentador para células de Batería. Paralelismo máx.: 6 Baterías [32,4kWh]."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "BATERÍAS DE LITIO GOODWE BAJA TENSIÓN (51.2V)",
+      "modelo": "GW16-BAT-LV-G10",
+      "descripcion": "Batería [51.2Vdc] de litio ferrofosfato [LiFePO4] standalone . Protección IP65 . Capacidad: 16.1kWh (útil ≥14.9kWh) . Compatibilidad: líneas ES Uniq, ES-LD, ET-LV y EO G2 . Paralelismo máx.: 30 baterías . Descarga máx.: 10kW (0.63C) . Con supresor de incendios [aerosol]"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "BATERÍAS DE LITIO GOODWE ALTA TENSIÓN (435/380V)",
+      "modelo": "LX D5.0-10",
+      "descripcion": "Batería [435/380Vdc] de litio ferrofosfato [LiFePO4] standalone. Protección IP66. Capacidad: 5.0kWh . Compatibilidad: GW6000-ET-20, GW8000-ET-20, GW10K-ET-20, GW12K-ET-20, GW15K-ET-20. Ampliación: hasta 2 grupos de 4 baterías (20kWh) cada uno, permitiendo un total de hasta 8 baterías (40kWh)."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "BATERÍAS DE LITIO GOODWE ALTA TENSIÓN (435/380V)",
+      "modelo": "Acc de pared Lynx D",
+      "descripcion": "Permite instalar la batería de alta tensión GoodWe Lynx D sobre pared. Se pueden montar hasta 4 módulos de batería con un solo soporte de pared."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "BATERÍAS DE LITIO GOODWE ALTA TENSIÓN (435/380V)",
+      "modelo": "Base para Lynx D",
+      "descripcion": "El kit de montaje en piso GoodWe Lynx D permite colocar las unidades con una pequeña elevación sobre el suelo. Se pueden apilar un máximo de 4 módulos de batería sobre cada base de montaje."
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "BATERÍAS DE LITIO GOODWE ALTA TENSIÓN (435/380V)",
+      "modelo": "GW102.4-BAT-AC-G10",
+      "descripcion": "Batería HV [459-577 Vdc] de litio ferrofosfato [LiFePO4] standalone. IP55. Plateada. Capacidad: 102.4 kWh. Clase C4 contra corrosión. Enfriamiento por aire acondicionado. Antiincendio: aerosol. Compatible: GW50K-ET-10 y GW100K-ET-G10. Paralelo máx.: 4 baterías (409.6 kWh). Descarga: 1.1C"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "BATERÍAS DE LITIO GOODWE ALTA TENSIÓN (435/380V)",
+      "modelo": "GW112.6-BAT-AC-G10",
+      "descripcion": "Batería HV [505-635 Vdc] de litio ferrofosfato [LiFePO4] standalone. IP55. Plateada. Capacidad: 112.6 kWh. Clase C4 contra corrosión. Enfriamiento por aire acondicionado. Antiincendio: aerosol. Compatible: GW50K-ET-10 y GW100K-ET-G10. Paralelo máx.: 4 baterías (490.4 kWh). Descarga: 1.1C"
+    },
+    {
+      "marca": "GOODWE",
+      "categoria": "BATERÍAS DE LITIO GOODWE ALTA TENSIÓN (435/380V)",
+      "modelo": "GW208.9-BAT-LC-G10",
+      "descripcion": "Batería HV [596-750 Vdc] de litio ferrofosfato [LiFePO4] standalone. IP55. Plateada. Capacidad: 208.9 kWh. Clase C4 contra corrosión. Refrigeración líquida. Antiincendio: aerosol. Compatible: GW100K-ET-G10. Paralelo máx.: 4 baterías (835.6 kWh). Descarga: 0.6C"
+    },
+    {
+      "marca": "GROWATT",
+      "categoria": "INVERSORES OFF-GRID",
+      "modelo": "SPF 3000 TL HVM 48",
+      "descripcion": "3kW/230VCA /Bat. litio o plomo-ácido /1 MPPT - Prioridad red o solar configurable/no paralelizable"
+    },
+    {
+      "marca": "GROWATT",
+      "categoria": "INVERSORES OFF-GRID",
+      "modelo": "SPF 6000 ES Plus",
+      "descripcion": "6kW/230VCA /Bat. litio o plomo-ácido /2 MPPT/Puede funcionar sin batería/WiFi incluido/Entrada grupo electrógeno Horario carga-descarga programable/Paralelizable hasta 36kW Apto red trifásica/Permite alim la carga desde la red y del campo FV al mismo tiempo"
+    },
+    {
+      "marca": "GROWATT",
+      "categoria": "ACCESORIOS INVERSORES GROWATT",
+      "modelo": "Shine WiFi Module",
+      "descripcion": "Módulo Wi-Fi GROWATT para inversores off-Grid"
+    },
+    {
+      "marca": "SINEXCEL ISUNA",
+      "categoria": "INVERSORES OFF-GRID",
+      "modelo": "O3K-SOL-G2",
+      "descripcion": "3kW/230VCA /Bat. litio o plomo-ácido 48V /1 MPPT 60-500V, hasta 3750 Wp/Carga de batería hasta 50A/Entrada grupo electrógeno/Paralelizable hasta 6 equipos/WiFi y Bluetooth incorporados/IP20/Garantía 3 años"
+    },
+    {
+      "marca": "SINEXCEL ISUNA",
+      "categoria": "INVERSORES OFF-GRID",
+      "modelo": "O6K-SOL-G2",
+      "descripcion": "6kW/230VCA /Bat. litio o plomo-ácido 48V /1 MPPT 60-500V, hasta 7500 Wp/Carga de batería hasta 100A/Entrada grupo electrógeno/Paralelizable hasta 6 equipos/WiFi y Bluetooth incorporados/IP20/Garantía 3 años"
+    },
+    {
+      "marca": "NARADA",
+      "categoria": "BAJA TENSIÓN 51.2V",
+      "modelo": "51.2NESR100",
+      "descripcion": "Módulo de batería LFP Tensión nominal 51.2V - Cap nom 5.12kWh - Prof. desc 95% - Vida útil +6000 ciclos Compatibilidad con inversores: Deye, Growatt, Voltronic, Must, Victron, Solis, SMA, Studer, etc. Corr. carga/desc. Normal 100A - Peso 42kg - Comunic RS485, CAN"
+    },
+    {
+      "marca": "NARADA",
+      "categoria": "BAJA TENSIÓN 51.2V",
+      "modelo": "Kit cables 51.2NESR100 - 1m",
+      "descripcion": "Par de canbles de potencia para conexión a inversor 25mm2, 1m"
+    },
+    {
+      "marca": "NARADA",
+      "categoria": "BAJA TENSIÓN 51.2V",
+      "modelo": "Kit cables 51.2NESR100 - 0.6m",
+      "descripcion": "Par de canbles de potencia para conexión a inversor 25mm2, 0.6m"
+    },
+    {
+      "marca": "NARADA",
+      "categoria": "BAJA TENSIÓN 51.2V",
+      "modelo": "Soporte 51.2NESR100",
+      "descripcion": "Conjunto de 2 soportes de montaje para módulo de batería 51.2NESR100"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "BAJA TENSIÓN 12V",
+      "modelo": "RT12100G31",
+      "descripcion": "Batería LPF multipropósito Tensión nominal 12.8V - Cap nom 1289Wh/100Ah - CAN, RS485, Bluetooth, Dry Contact - IP67 - Vida útil +4500 ciclos (25°C) - Peso 12kg."
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "BAJA TENSIÓN 51.2V",
+      "modelo": "UF5000",
+      "descripcion": "Módulo de batería LFP Tensión nominal 51.2V - Cap nom 5.12kWh - Prof. desc 95% - Vida útil +6000 ciclos Corr. carga/desc. Normal 100A - Max. 121-200A @ 15seg. Peso 42kg - Comunic RS 232, RS485, CAN"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "BAJA TENSIÓN 51.2V",
+      "modelo": "FIDUS - FB-L-5.12",
+      "descripcion": "FIDUS Módulo de batería LFP Tensión nominal 51.2V - Cap nom 5.12kWh - Prof. desc 97% - Vida útil +6000 ciclos Corr. carga/desc. Normal 100A - Max. 121-200A @ 15seg. IP65 - Peso 45kg - Comunic RS485, CAN - Con kit de cables"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "BAJA TENSIÓN 51.2V",
+      "modelo": "FB-L-16-Pro c/ruedas y cables",
+      "descripcion": "FIDUS PLUS Módulo de batería LFP Tensión nominal 51.2V - Cap nom 16.076kWh - Prof. desc 100% - Vida útil +8000 ciclos Corr. carga/desc. Normal 200A - Max. 300A @ 15seg. IP65 - Peso 130kg - Comunic RS485, CAN - Con calefacción y módulo antiincendio - Con kit de cables y ruedas"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "BAJA TENSIÓN 51.2V",
+      "modelo": "FB-L-16-Pro c/soporte y cables",
+      "descripcion": "FIDUS PLUS Módulo de batería LFP Tensión nominal 51.2V - Cap nom 16.076kWh - Prof. desc 100% - Vida útil +8000 ciclos Corr. carga/desc. Normal 200A - Max. 300A @ 15seg. IP65 - Peso 130kg - Comunic RS485, CAN - Con calefacción y módulo antiincendio - Con kit de cables y soporte de pared"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "ACCESORIOS BATERÍAS PYLONTECH BAJA TENSIÓN",
+      "modelo": "Soporte US3",
+      "descripcion": "Conjunto de 2 soportes de montaje para módulo de batería US3000/3000C"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "ACCESORIOS BATERÍAS PYLONTECH BAJA TENSIÓN",
+      "modelo": "Soporte US5",
+      "descripcion": "Conjunto de 2 soportes de montaje para módulo de batería US5000"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "ACCESORIOS BATERÍAS PYLONTECH BAJA TENSIÓN",
+      "modelo": "Kit cables US",
+      "descripcion": "Potencia 2 x 2m (positivo y negativo) + Comun. 1 x 3.5m RJ45 (no apto CAN)"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "ACCESORIOS BATERÍAS PYLONTECH BAJA TENSIÓN",
+      "modelo": "Wifi Stick FIDUS",
+      "descripcion": "Wifi Stick para baterías FIDUS FB-L-5.12"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "BATERÍAS DE LITIO PYLONTECH ALTA TENSIÓN",
+      "modelo": "H48074",
+      "descripcion": "Módulo de Batería LFP Tensión nominal 48V - Cap nom 3550Wh/74Ah - Prof. desc 90% - Vida útil +6000 ciclos (25°C) - Peso 35kg - Comunic RS 232, RS485, CAN"
+    },
+    {
+      "marca": "PYLONTECH",
+      "categoria": "BATERÍAS DE LITIO PYLONTECH ALTA TENSIÓN",
+      "modelo": "SC1000-100S",
+      "descripcion": "Módulo de control (BMS) para baterías PYLONTECH de alta tensión H48074 Tensión de operación 200/1000V - Corriente de carga/descarga (Max.) 100A Tensión de descarga 200/1000 V - Comunicación Modbus RTU/CAN"
+    },
+    {
+      "marca": "JSD SOLAR",
+      "categoria": "INVERSORES OFF-GRID MONOFÁSICOS",
+      "modelo": "J6500HC",
+      "descripcion": "6.5kW/230VCA /Bat. litio o plomo-ácido /1 MPPT/Puede funcionar sin batería/ Apto red trifásica/Permite alim la carga desde la red y del campo FV al mismo tiempo/Wi-Fi incorporado"
+    },
+    {
+      "marca": "JSD SOLAR",
+      "categoria": "ACCESORIOS INVERSORES JSD SOLAR",
+      "modelo": "Wi-Fi Plug Pro 05",
+      "descripcion": "Módulo Wi-Fi para inversores off-grid JSD SOLAR J5500HPC"
+    },
+    {
+      "marca": "JSD SOLAR",
+      "categoria": "ACCESORIOS INVERSORES JSD SOLAR",
+      "modelo": "Wi-Fi Plug Pro",
+      "descripcion": "Módulo Wi-Fi para inversores off-grid JSD SOLAR J6200HP / J11000H"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "STRING BOX/CAJA DE CONJUNCIÓN - Plug & Play",
+      "modelo": "BHS-1/1 OL",
+      "descripcion": "Protección de sobrecarga PV 1 entrada/1 salida - 292 x 220 x 120mm - Tensión max 1000VCC - IP 65 - Policarbonato - Montaje en pared - Temp -20°C/+60°C - Humedad 99% - Altura 2000m"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "STRING BOX/CAJA DE CONJUNCIÓN - Plug & Play",
+      "modelo": "BHS-1/1",
+      "descripcion": "String-box 1 entrada/1 salida - 292 x 220 x 120mm - Tensión max 1000VCC - IP 65 - Policarbonato - Montaje en pared - Temp -20°C/+60°C - Humedad 99% - Altura 2000m"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "STRING BOX/CAJA DE CONJUNCIÓN - Plug & Play",
+      "modelo": "BHS-2/1",
+      "descripcion": "String-box 2 entradas/1 salida - 292 x 220 x 120mm - Tensión max 1000VCC - IP 65 - Policarbonato - Montaje en pared - Temp -20°C/+60°C - Humedad 99% - Altura 2000m"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "STRING BOX/CAJA DE CONJUNCIÓN - Plug & Play",
+      "modelo": "BHS-2/2",
+      "descripcion": "String-box 2 entradas/2 salidas - 292 x 370 x 132mm -Tensión max 1000VCC - IP 65 - Policarbonato - Montaje en pared - Temp -20°C/+60°C - Humedad 99% - Altura 2000m"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "STRING BOX/CAJA DE CONJUNCIÓN - Plug & Play",
+      "modelo": "BHS-4/2",
+      "descripcion": "String-box 4 entradas/2 salidas - 292 x 370 x 132mm - Tensión max 1000VCC - IP 65 - Policarbonato - Montaje en pared - Temp -20°C/+60°C - Humedad 99% - Altura 2000m"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "SECCIONADORES BAJO CARGA CC FV",
+      "modelo": "BYT.2-32",
+      "descripcion": "Seccionador rotativo CC - 1200VCC - 32A - 4 polos - Uimp 8kV - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "SECCIONADORES BAJO CARGA CC FV",
+      "modelo": "BB1H-63 2P",
+      "descripcion": "Seccionador basculante CC - 600VCC - 25A - 2 polos - Uimp 8kV - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "SECCIONADORES BAJO CARGA CC FV",
+      "modelo": "BB1H-63 4P 40A",
+      "descripcion": "Seccionador basculante CC - 1200VCC - 40A - 4 polos - Uimp 8kV - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "SECCIONADORES BAJO CARGA CC FV",
+      "modelo": "BB1H-63 4P 63A",
+      "descripcion": "Seccionador basculante CC - 1200VCC - 63A - 4 polos - Uimp 8kV - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "INTERRUPTORES TM CC FV",
+      "modelo": "BB1-63-2P",
+      "descripcion": "Interruptor TM CC - 25A - 2Polos - Tensión de trabajo 600VCC - Uimp 6kV - Capacidad de Corte 6kA - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "INTERRUPTORES TM CC FV",
+      "modelo": "BB1-63-4P",
+      "descripcion": "Interruptor TM CC - 4oA - 4Polos- Tensión de trabajo 1200VCC - Uimp 6kV - Capacidad de Corte 8kA - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "INTERRUPTORES TM CC FV",
+      "modelo": "BB2-40-2P",
+      "descripcion": "Interruptor TM CC - 40A - 2Polos - Tensión de trabajo 1000VCC - Uimp 8kV - Capacidad de Corte 1.5kA - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "INTERRUPTORES TM CC FV",
+      "modelo": "BDM 125",
+      "descripcion": "Interruptor TM CC - 2Polos - Tensión nominal 500V - Corriente nominal 125A - Uimp 8kV - Ics 15kA - IP20"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "INTERRUPTORES TM CC FV",
+      "modelo": "BDM 125 IP65",
+      "descripcion": "Interruptor TM CC IP65 - 2Polos - Tensión nominal 500V - Corriente nominal 125A - Uimp 8kV - Ics 15kA"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "INTERRUPTORES TM CC FV",
+      "modelo": "BDM 250",
+      "descripcion": "Interruptor TM CC - 2Polos - Tensión nominal 500V - Corriente nominal 250A - Uimp 8kV - Ics 15kA - IP20"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "INTERRUPTORES TM CC FV",
+      "modelo": "BDM 250 IP65",
+      "descripcion": "Interruptor TM CC - 2Polos - Tensión nominal 500V - Corriente nominal 250A - Uimp 8kV - Ics 15kA"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DESCARGADORES CC FV",
+      "modelo": "BUD-40-2",
+      "descripcion": "Descargador de CC - 2Polos - Tipo 2 - Tensión de trabajo 600VCC - Imax 40kA - Up ≤2kV - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DESCARGADORES CC FV",
+      "modelo": "BUD-40-3",
+      "descripcion": "Descargador de CC - 3Polos - Tipo 2 - Tensión de trabajo 1000VCC - Imax 40kA - Up ≤3.8kV - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DESCARGADORES CC FV",
+      "modelo": "BUD-1500",
+      "descripcion": "Descargador de CC - 3Polos - Tipo 2 - Tensión de trabajo 1500VCC - Imax 40kA - Up ≤5.5kV - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "FUSIBLES & PORTAFUSIBLES CC FV",
+      "modelo": "BR-30",
+      "descripcion": "Base portafusible FV unipolar - 1000V - 30A - Fusible 10 x 38 - IP20 - Indicador de falla - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DESCARGADORES CA BT",
+      "modelo": "BUA-40-2P",
+      "descripcion": "Descargador de CA - 2Polos - Tipo 2 - Tensión max. de trabajo 275VCA - Imax 40kA - Up ≤1.5kV - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DESCARGADORES CA BT",
+      "modelo": "BUA-40-4P",
+      "descripcion": "Descargador de CA - 4Polos - Tipo 2 - Tensión max. de trabajo 385VCA - Imax 40kA - Up ≤1.8kV - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DISYUNTOR DIFERENCIAL CA BT",
+      "modelo": "BB1LE-63 2P 25A 30mA",
+      "descripcion": "Disyuntor Diferencial CA - 1P+N - 230VAC - 25A - 30mA - Icc 10kA - Uimp 6kV - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DISYUNTOR DIFERENCIAL CA BT",
+      "modelo": "BB1LE-63 2P 40A 30mA",
+      "descripcion": "Disyuntor Diferencial CA - 1P+N - 230VAC - 40A - 30mA - Icc 10kA - Uimp 6kV - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DISYUNTOR DIFERENCIAL CA BT",
+      "modelo": "BB1LE-63 4P 40A 30mA",
+      "descripcion": "Disyuntor Diferencial CA - 3P+N - 400/415VAC - 40A - 30mA - Icc 10kA - Uimp 6kV - IP20 - Riel DIN"
+    },
+    {
+      "marca": "BENY",
+      "categoria": "DISYUNTOR DIFERENCIAL CA BT",
+      "modelo": "BB1LE-63 4P 63A 100mA",
+      "descripcion": "Disyuntor Diferencial CA - 3P+N - 400/415VAC - 63A - 30mA - Icc 10kA - Uimp 6kV - IP20 - Riel DIN"
+    },
+    {
+      "marca": "OANISO",
+      "categoria": "FUSIBLES & PORTAFUSIBLES CC FV",
+      "modelo": "OSVP_30L",
+      "descripcion": "Base portafusible FV unipolar - 1500V - 32A - Fusible 10 x 85 - IP20 - Riel DIN"
+    },
+    {
+      "marca": "OANISO",
+      "categoria": "FUSIBLES & PORTAFUSIBLES CC FV",
+      "modelo": "OSVP30 15A",
+      "descripcion": "Fusible tipo gPV - 1000VDC - 15A - 10 x 38mm"
+    },
+    {
+      "marca": "OANISO",
+      "categoria": "FUSIBLES & PORTAFUSIBLES CC FV",
+      "modelo": "OSVP30 20A",
+      "descripcion": "Fusible tipo gPV - 1000VDC - 20A - 10 x 38mm"
+    },
+    {
+      "marca": "OANISO",
+      "categoria": "FUSIBLES & PORTAFUSIBLES CC FV",
+      "modelo": "OSVP30L 15A",
+      "descripcion": "Fusible tipo gPV - 1500VDC - 15A - 10 x 85mm"
+    },
+    {
+      "marca": "OANISO",
+      "categoria": "FUSIBLES & PORTAFUSIBLES CC FV",
+      "modelo": "OSVP30L 20A",
+      "descripcion": "Fusible tipo gPV - 1500VDC - 20A - 10 x 85mm"
+    },
+    {
+      "marca": "QC SOLAR",
+      "categoria": "CONECTORES MC4",
+      "modelo": "QC4.10-cd",
+      "descripcion": "Par MC4 (m/h) – Cobre estañado - Un 1500V – In 80A – h/ 16mm2 – IP68 (h/ 1h) /IP65 - R ≤ 0.5mΩ – Tmax 115℃ - Ui 16KV"
+    },
+    {
+      "marca": "QC SOLAR",
+      "categoria": "CONECTORES MC4",
+      "modelo": "QC4.Y",
+      "descripcion": "Par MC4 tipo branch 2 entradas y 1 salida (2m y 1h + 1m y 2h) - Un 1500V – In 50A – IP68 - R ≤ 0.5mΩ – Tmax 85℃"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 4mm2 - Negro - 100m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 4mm2 - Rojo - 100m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 4mm2 - Negro - 250m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 4mm2 - Rojo - 250m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 4mm2 - Negro - 1000m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 4mm2 - Rojo - 1000m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 6mm2 - Negro - 100m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 6mm2 - Rojo - 100m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 6mm2 - Negro - 250m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "WINPOWER",
+      "categoria": "CABLE FV",
+      "modelo": "Cable FV 6mm2 - Rojo - 250m",
+      "descripcion": "Certificación IEC 62930 – Tipo H1Z2Z2-K - Tensión de operación hasta 1500VCC – Tensión soportada 6.5 kV AC / 5 min – UV resist – Halogen free – Temp. –40 °C a +90 °C"
+    },
+    {
+      "marca": "SUNFORSON",
+      "categoria": "ESTRUCTURAS",
+      "modelo": "SNFRSN Triángulo",
+      "descripcion": "Soporte Estructura Sunforson - KIT x 4 PANELES - Montaje triangular c/ 4 Triángulos - Inclinación de 20° a 30° - Techo Plano - Perfil Aluminio con Tornillería Acero Inoxidable - 4 rieles de 2,40 m con empalmes"
+    },
+    {
+      "marca": "SUNFORSON",
+      "categoria": "ESTRUCTURAS",
+      "modelo": "SNFRSN Coplanar",
+      "descripcion": "Soporte Estructura Sunforson - KIT x 4 PANELES - Montaje Perfil L - Techo Inclinado - Perfil Aluminio con Tornillería Acero Inoxidable - 4 rieles de 2,40 m con empalmes"
+    },
+    {
+      "marca": "SUNFORSON",
+      "categoria": "ESTRUCTURAS",
+      "modelo": "SNFRSN Mini Riel",
+      "descripcion": "Soporte Estructura Sunforson - KIT x 4 PANELES (10 mini rieles) - Montaje sobre perfil - Techo Inclinado - Perfil Aluminio con Tornillería Acero Inoxidable"
+    }
+  ]
+}
